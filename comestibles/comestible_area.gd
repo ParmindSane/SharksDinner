@@ -11,11 +11,11 @@ func getPadre():
 	return padre
 	
 
-signal enBocado
+signal s_enBocado
 func enBocar():
-	enBocado.emit()
+	s_enBocado.emit()
 	
 
-signal mordido
+signal s_mordido
 func morder():
-	mordido.emit()
+	s_mordido.emit()

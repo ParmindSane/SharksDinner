@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://ctxy8pn8nt5bw"]
+
+[ext_resource type="Script" uid="uid://cxlosbfgg0ls6" path="res://menu/nivel_completado.gd" id="1_8en7l"]
+[ext_resource type="Texture2D" uid="uid://bgw3jse6x7wvq" path="res://niveles/assets/underwater.png" id="2_pdh2y"]
+[ext_resource type="Theme" uid="uid://cueeoqe3twom3" path="res://UI/assets/menuButts.tres" id="3_yyxuu"]
+[ext_resource type="Texture2D" uid="uid://dvnw1inkaaw0c" path="res://shark/assets/shark.png" id="4_uy7ar"]
+
+[node name="NivelCompletado" type="Node2D" unique_id=1901856509 node_paths=PackedStringArray("buttPlay", "buttSalir")]
+script = ExtResource("1_8en7l")
+buttPlay = NodePath("CanvasLayer/HBoxContainer/VBoxContainer/Button")
+buttSalir = NodePath("CanvasLayer/HBoxContainer/VBoxContainer/Button2")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1899507386]
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=264988672]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_pdh2y")
+expand_mode = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer" unique_id=1970868253]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/HBoxContainer" unique_id=243160625]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_constants/separation = 24
+alignment = 1
+
+[node name="Button" type="Button" parent="CanvasLayer/HBoxContainer/VBoxContainer" unique_id=1846529487]
+layout_mode = 2
+size_flags_horizontal = 4
+theme = ExtResource("3_yyxuu")
+text = "Repetir"
+
+[node name="Button2" type="Button" parent="CanvasLayer/HBoxContainer/VBoxContainer" unique_id=1159088190]
+layout_mode = 2
+size_flags_horizontal = 4
+theme = ExtResource("3_yyxuu")
+theme_override_font_sizes/font_size = 32
+text = "Salir"
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/HBoxContainer" unique_id=521422250]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+offset_transform_enabled = true
+offset_transform_scale = Vector2(2, 2)
+texture = ExtResource("4_uy7ar")
+stretch_mode = 3
+flip_h = true

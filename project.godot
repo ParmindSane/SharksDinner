@@ -11,24 +11,32 @@ config_version=5
 [application]
 
 config/name="SharksDinner_2026"
-run/main_scene="uid://cwaaarvifu3vo"
+run/main_scene="uid://cwuwcqp1a5b0o"
 config/features=PackedStringArray("4.7", "Mobile")
 config/icon="res://icon.svg"
 
+[autoload]
+
+Global="*uid://dlky5sxc73l65"
+
 [display]
 
+window/size/mode=2
 window/size/resizable=false
 window/stretch/mode="canvas_items"
 window/stretch/aspect="ignore"
 
 [editor]
 
-movie_writer/movie_file="E:/Programacosas/SharksDinner2026/.ogv"
+movie_writer/ogv/encoding_speed=3
+movie_writer/movie_file="E:/Producciones/Programacosas/SharksDinner_2026/.ogv"
+movie_writer/fps=30
 
 [global_group]
 
 comestible=""
 Shark=""
+spawners=""
 
 [layer_names]
 

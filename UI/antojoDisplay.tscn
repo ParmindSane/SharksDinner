@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://6w5h3pe6rmpx"]
+
+[ext_resource type="Script" uid="uid://d3dh5c4l15ryy" path="res://UI/antojoDisplay.gd" id="1_oxl5j"]
+[ext_resource type="Texture2D" uid="uid://8a4wffcjb7g8" path="res://comestibles/fish/assets/fish.png" id="2_3xthk"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_ckf0l"]
+font_size = 32
+
+[node name="AntojoDisplay" type="HBoxContainer" unique_id=654729630 node_paths=PackedStringArray("textureRect", "label")]
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -22.5
+offset_bottom = 22.5
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_oxl5j")
+textureRect = NodePath("TextureRect")
+label = NodePath("Label")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=835220589]
+layout_mode = 2
+texture = ExtResource("2_3xthk")
+expand_mode = 3
+
+[node name="Label" type="Label" parent="." unique_id=2127062261]
+layout_mode = 2
+text = "x1"
+label_settings = SubResource("LabelSettings_ckf0l")

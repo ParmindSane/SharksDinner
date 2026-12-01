@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://cwuwcqp1a5b0o"]
+
+[ext_resource type="Script" uid="uid://1hkh217u4uba" path="res://menu/menu.gd" id="1_6nwqt"]
+[ext_resource type="Texture2D" uid="uid://duwjvjsi1uc5n" path="res://menu/assets/title.png" id="1_j0t7f"]
+[ext_resource type="Theme" uid="uid://cueeoqe3twom3" path="res://UI/assets/menuButts.tres" id="2_g18jx"]
+[ext_resource type="Texture2D" uid="uid://bgw3jse6x7wvq" path="res://niveles/assets/underwater.png" id="2_pbjm4"]
+[ext_resource type="PackedScene" uid="uid://dv60a8jarbo0u" path="res://menu/credits.tscn" id="5_svuvw"]
+
+[node name="Menu" type="Node2D" unique_id=530540255 node_paths=PackedStringArray("buttPlay", "buttSalir", "buttCred", "credits")]
+script = ExtResource("1_6nwqt")
+buttPlay = NodePath("CanvasLayer/HBoxContainer/VBoxContainer/Button")
+buttSalir = NodePath("CanvasLayer/HBoxContainer/VBoxContainer/Button2")
+buttCred = NodePath("CanvasLayer/HBoxContainer/VBoxContainer/Button3")
+credits = NodePath("Credits")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=137158610]
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=1373408527]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_pbjm4")
+expand_mode = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer" unique_id=2132657154]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/HBoxContainer" unique_id=1085448626]
+layout_mode = 2
+texture = ExtResource("1_j0t7f")
+stretch_mode = 5
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/HBoxContainer" unique_id=1438380295]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_constants/separation = 24
+alignment = 1
+
+[node name="Button" type="Button" parent="CanvasLayer/HBoxContainer/VBoxContainer" unique_id=688718997]
+layout_mode = 2
+size_flags_horizontal = 4
+theme = ExtResource("2_g18jx")
+text = "Jugar"
+
+[node name="Button3" type="Button" parent="CanvasLayer/HBoxContainer/VBoxContainer" unique_id=352294678]
+layout_mode = 2
+size_flags_horizontal = 4
+theme = ExtResource("2_g18jx")
+theme_override_font_sizes/font_size = 32
+text = "Créditos"
+
+[node name="Button2" type="Button" parent="CanvasLayer/HBoxContainer/VBoxContainer" unique_id=2041623977]
+layout_mode = 2
+size_flags_horizontal = 4
+theme = ExtResource("2_g18jx")
+theme_override_font_sizes/font_size = 32
+text = "Salir"
+
+[node name="Credits" parent="." unique_id=1258700530 instance=ExtResource("5_svuvw")]
+visible = false

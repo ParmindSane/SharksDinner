@@ -1,0 +1,82 @@
+[gd_scene format=3 uid="uid://dv60a8jarbo0u"]
+
+[ext_resource type="Script" uid="uid://1ghfgb0xmbpj" path="res://menu/credits.gd" id="1_nidem"]
+[ext_resource type="Theme" uid="uid://cueeoqe3twom3" path="res://UI/assets/menuButts.tres" id="1_wp78b"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nidem"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+bg_color = Color(0.24, 0.318, 0.6, 0.9019608)
+corner_radius_top_left = 40
+corner_radius_top_right = 40
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+corner_detail = 5
+expand_margin_top = 16.0
+expand_margin_bottom = 16.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_nidem"]
+content_margin_left = 16.0
+content_margin_right = 16.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_x2hwc"]
+content_margin_left = 16.0
+content_margin_right = 16.0
+
+[node name="Credits" type="CanvasLayer" unique_id=1258700530]
+script = ExtResource("1_nidem")
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=327587486]
+custom_minimum_size = Vector2(461.895, 0)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -32.5
+offset_top = -11.5
+offset_right = 32.5
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_nidem")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer" unique_id=21153154]
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="Button" type="Button" parent="PanelContainer/VBoxContainer" unique_id=200844477]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme = ExtResource("1_wp78b")
+text = "Volver"
+
+[node name="Yo" type="RichTextLabel" parent="PanelContainer/VBoxContainer" unique_id=1704837197]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_nidem")
+bbcode_enabled = true
+text = "Juego creado por [url=https://www.youtube.com/@Parmind88]Parmind Sane[/url]."
+fit_content = true
+
+[node name="Scratch" type="RichTextLabel" parent="PanelContainer/VBoxContainer" unique_id=2132976980]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_nidem")
+bbcode_enabled = true
+text = "Sprites de \"Shark\", \"Fish\" y \"Underwater\" creados por [url=https://scratch.mit.edu]Scratch Foundation[/url], bajo licencia [url=https://creativecommons.org/licenses/by-sa/2.0/]CC BY-SA 2.0[/url]."
+fit_content = true
+
+[node name="Kenney" type="RichTextLabel" parent="PanelContainer/VBoxContainer" unique_id=1175432953]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_x2hwc")
+bbcode_enabled = true
+text = "Otros sprites fueron tomados del \"Fish Pack 2.0\" creado por [url=www.kenney.nl]Kenney[/url], bajo licencia [url=http://creativecommons.org/publicdomain/zero/1.0/]CC0[/url]."
+fit_content = true
+
+[connection signal="pressed" from="PanelContainer/VBoxContainer/Button" to="." method="_on_button_pressed"]
+[connection signal="meta_clicked" from="PanelContainer/VBoxContainer/Yo" to="." method="_on_label_meta_clicked"]
+[connection signal="meta_clicked" from="PanelContainer/VBoxContainer/Scratch" to="." method="_on_label_meta_clicked"]
+[connection signal="meta_clicked" from="PanelContainer/VBoxContainer/Kenney" to="." method="_on_label_meta_clicked"]

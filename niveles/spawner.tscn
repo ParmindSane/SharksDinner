@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://cqjbxsfrjjn81"]
+
+[ext_resource type="Script" uid="uid://cifkavgwnjmaj" path="res://niveles/spawner.gd" id="1_jri6o"]
+[ext_resource type="PackedScene" uid="uid://dpd13gkjceonr" path="res://comestibles/fish/fish.tscn" id="2_lm4lk"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sau36"]
+resource_local_to_scene = true
+size = Vector2(100, 100)
+
+[node name="Spawner" type="CollisionShape2D" unique_id=870668188 groups=["spawners"]]
+shape = SubResource("RectangleShape2D_sau36")
+script = ExtResource("1_jri6o")
+spawneable = ExtResource("2_lm4lk")

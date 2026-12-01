@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://duwjvjsi1uc5n"
-path="res://.godot/imported/title.png-a85452581cf3f19d58d04f62b980319b.ctex"
+uid="uid://dtp0rvl4xmovw"
+path="res://.godot/imported/centro.svg-d14ec3607879b604c693a3dc97aa7c85.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://UI/assets/title.png"
-dest_files=["res://.godot/imported/title.png-a85452581cf3f19d58d04f62b980319b.ctex"]
+source_file="res://niveles/assets/centro.svg"
+dest_files=["res://.godot/imported/centro.svg-d14ec3607879b604c693a3dc97aa7c85.ctex"]
 
 [params]
 
@@ -38,3 +38,6 @@ process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
 detect_3d/compress_to=1
+svg/scale=1.0
+editor/scale_with_editor_scale=false
+editor/convert_colors_with_editor_theme=false
